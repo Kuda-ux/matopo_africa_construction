@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matopoafricaconstruction.co.zw/sitemap.xml
