@@ -10,10 +10,10 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-5">
-              <img src="/logo.svg" alt={COMPANY_NAME} className="h-12 w-12 object-contain bg-white rounded-lg p-1" />
+              <img src="/logo.svg" alt={COMPANY_NAME} className="h-14 w-14 object-contain bg-white rounded-lg p-1" />
               <div>
-                <span className="text-base font-bold leading-tight block">Matopo Africa</span>
-                <span className="text-sm font-semibold text-[#22A652] leading-tight block">Construction</span>
+                <span className="text-lg font-extrabold leading-none tracking-tight block">MATOPO AFRICA</span>
+                <span className="text-xs font-bold text-[#22A652] leading-none tracking-[0.15em] uppercase mt-1 block">Construction</span>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">

@@ -19,28 +19,31 @@ export default function Navbar() {
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 shrink-0">
-            <img src="/logo.svg" alt="Matopo Africa Construction" className="h-14 w-14 object-contain" />
-            <div className="hidden sm:block">
-              <span className="text-lg font-bold text-[#111111] leading-tight block">Matopo Africa</span>
-              <span className="text-sm font-semibold text-[#22A652] leading-tight block">Construction</span>
+          {/* Logo + Brand Name */}
+          <Link to="/" className="flex items-center gap-2.5 shrink-0 group">
+            <img src="/logo.svg" alt="Matopo Africa Construction" className="h-12 w-12 sm:h-14 sm:w-14 object-contain" />
+            <div className="flex flex-col">
+              <span className="text-base sm:text-lg font-extrabold text-[#111111] leading-none tracking-tight">MATOPO AFRICA</span>
+              <span className="text-[11px] sm:text-xs font-bold text-[#22A652] leading-none tracking-[0.15em] uppercase mt-0.5">Construction</span>
             </div>
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-7">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium transition-colors duration-200 hover:text-[#22A652] ${
+                className={`text-sm font-medium transition-colors duration-200 hover:text-[#22A652] relative py-1 ${
                   location.pathname === link.path
-                    ? 'text-[#22A652] border-b-2 border-[#22A652] pb-1'
+                    ? 'text-[#22A652]'
                     : 'text-[#111111]'
                 }`}
               >
                 {link.name}
+                {location.pathname === link.path && (
+                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#22A652] rounded-full"></span>
+                )}
               </Link>
             ))}
           </div>

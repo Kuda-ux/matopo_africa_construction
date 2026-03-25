@@ -3,23 +3,56 @@ import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 
-const projectCategories = ['All', 'Residential', 'Commercial', 'Aluminium & Glass', 'A-Frame Structures'];
+const projectCategories = ['All', 'Residential', 'Commercial', 'Aluminium & Glass', 'Garage Doors', 'Shower Cubicles', 'Roller Shutters', 'A-Frame Structures'];
 
 const projects = [
+  // Residential
   { id: 1, src: '/images/project-modern-home-windows.jpg', title: 'Modern Home with Aluminium Windows', category: 'Residential', description: 'A stunning modern residential home featuring large aluminium windows with stone cladding and paved driveway.' },
-  { id: 2, src: '/images/project-bay-window.jpg', title: 'Corner Bay Window Installation', category: 'Aluminium & Glass', description: 'Beautiful aluminium corner bay window with stone cladding detail and casement top-hung openers.' },
   { id: 3, src: '/images/project-modern-home-exterior.jpg', title: 'Modern Home Exterior', category: 'Residential', description: 'Contemporary residential home with aluminium sliding doors, fixed windows, and professional stone cladding finishing.' },
-  { id: 4, src: '/images/project-door-installation.jpg', title: 'Aluminium Door Installation', category: 'Aluminium & Glass', description: 'Our team on-site installing aluminium sliding doors with precision fitting and professional workmanship.' },
-  { id: 5, src: '/images/project-sliding-door.jpg', title: 'Residential Sliding Door', category: 'Aluminium & Glass', description: 'Aluminium sliding door installation on a residential property, improving access and natural light.' },
   { id: 6, src: '/images/project-house-construction.jpg', title: 'House Under Construction', category: 'Residential', description: 'Residential construction project with aluminium windows being fitted during the build phase.' },
   { id: 7, src: '/images/project-thatched-home.jpg', title: 'Traditional Thatched Home', category: 'Residential', description: 'A charming brick residential home with thatched roof and aluminium window installations.' },
+  { id: 14, src: '/images/project-double-storey.jpg', title: 'Double Storey Construction', category: 'Residential', description: 'A double-storey residential property under construction with aluminium window frames being fitted.' },
+  { id: 18, src: '/images/project-completed-house-windows.jpg', title: 'Completed House with Window Fitments', category: 'Residential', description: 'Newly completed residential home with tiled roof and freshly installed aluminium casement and sliding windows throughout.' },
+  { id: 22, src: '/images/project-team-door-install.jpg', title: 'Team Installing Aluminium Door', category: 'Residential', description: 'Our professional installation crew fitting an aluminium entrance door on a new residential build.' },
+  { id: 23, src: '/images/project-house-corner-view.jpg', title: 'Residential Home Corner View', category: 'Residential', description: 'Completed residential home with tiled roof and aluminium sliding windows — finished to a high standard.' },
+  { id: 24, src: '/images/project-house-courtyard.jpg', title: 'Residential Courtyard Build', category: 'Residential', description: 'Residential courtyard area under final finishing with aluminium window installations and tiled roofing.' },
+
+  // Commercial
   { id: 8, src: '/images/project-commercial-shopfront.jpg', title: 'Commercial Shopfront Glass', category: 'Commercial', description: 'Large commercial shopfront with aluminium-framed glass sliding doors for a shopping centre.' },
   { id: 9, src: '/images/project-village-mall.jpg', title: 'The Village Mall', category: 'Commercial', description: 'Complete commercial construction and aluminium shopfront installation for The Village Mall.' },
+
+  // Aluminium & Glass
+  { id: 2, src: '/images/project-bay-window.jpg', title: 'Corner Bay Window Installation', category: 'Aluminium & Glass', description: 'Beautiful aluminium corner bay window with stone cladding detail and casement top-hung openers.' },
+  { id: 4, src: '/images/project-door-installation.jpg', title: 'Aluminium Door Installation', category: 'Aluminium & Glass', description: 'Our team on-site installing aluminium sliding doors with precision fitting and professional workmanship.' },
+  { id: 5, src: '/images/project-sliding-door.jpg', title: 'Residential Sliding Door', category: 'Aluminium & Glass', description: 'Aluminium sliding door installation on a residential property, improving access and natural light.' },
+  { id: 15, src: '/images/project-stable-door-install.jpg', title: 'Aluminium Stable Door Installation', category: 'Aluminium & Glass', description: 'Worker installing an aluminium stable door with louvre blades — combining security with ventilation on a residential property.' },
+  { id: 16, src: '/images/project-stable-door-newbuild.jpg', title: 'Stable Door on New Build', category: 'Aluminium & Glass', description: 'Brand new aluminium stable door with louvre section fitted on a freshly plastered residential property.' },
+  { id: 19, src: '/images/project-large-sliding-doors.jpg', title: 'Large Aluminium Sliding Doors', category: 'Aluminium & Glass', description: 'Floor-to-ceiling aluminium sliding doors with side casement windows on a new residential build — maximising natural light.' },
+  { id: 20, src: '/images/project-stable-door-brick.jpg', title: 'Stable Door on Brick Home', category: 'Aluminium & Glass', description: 'Aluminium stable door being installed on a brick residential property with canopy overhead protection.' },
+  { id: 21, src: '/images/project-veranda-window-wall.jpg', title: 'Veranda Window Wall', category: 'Aluminium & Glass', description: 'Large aluminium sliding door and window combination installed on a brick veranda — creating a seamless indoor-outdoor flow.' },
+
+  // Frameless Automated Garage Doors
+  { id: 25, src: '/images/project-frameless-garage-door.jpg', title: 'Frameless Automated Glass Garage Door', category: 'Garage Doors', description: 'Stunning frameless automated glass garage door installation — sleek, modern design with seamless glass panels providing maximum transparency and curb appeal.' },
+  { id: 26, src: '/images/project-frameless-garage-wide.jpg', title: 'Frameless Glass Garage Door Wide View', category: 'Garage Doors', description: 'Wide-angle view of our frameless automated glass garage door — featuring full-width toughened glass panels with automated opening mechanism.' },
+
+  // Shower Cubicles
+  { id: 27, src: '/images/project-shower-cubicle-dark.jpg', title: 'Frosted Glass Shower Cubicle', category: 'Shower Cubicles', description: 'Elegant frosted glass shower cubicle with dark aluminium frame installed in a residential bathroom — combining privacy with modern style.' },
+  { id: 28, src: '/images/project-shower-cubicle-corner.jpg', title: 'Corner Shower Enclosure', category: 'Shower Cubicles', description: 'Dark-framed frosted glass corner shower enclosure being professionally installed — featuring pivot door and fixed side panel.' },
+  { id: 29, src: '/images/project-shower-cubicle-frosted.jpg', title: 'Frosted Glass Corner Shower', category: 'Shower Cubicles', description: 'Completed frosted glass corner shower cubicle with dark aluminium frame and stainless steel handle — sleek and functional.' },
+  { id: 30, src: '/images/project-shower-white-frame.jpg', title: 'White Frame Shower Door', category: 'Shower Cubicles', description: 'Frosted glass shower door with white aluminium frame in a modern tiled bathroom — clean lines and a fresh aesthetic.' },
+  { id: 31, src: '/images/project-shower-white-full.jpg', title: 'White Frame Shower Enclosure', category: 'Shower Cubicles', description: 'Full-view frosted glass shower enclosure with white aluminium framing and sleek handle — installed in a newly tiled bathroom.' },
+  { id: 32, src: '/images/project-shower-clear-glass.jpg', title: 'Clear Glass Shower Cubicle', category: 'Shower Cubicles', description: 'Premium clear glass shower cubicle with aluminium frame installed in a modern bathroom with stone-effect tiles and rainfall showerhead.' },
+  { id: 33, src: '/images/project-shower-bathtub.jpg', title: 'Shower Cubicle on Bathtub', category: 'Shower Cubicles', description: 'Frosted glass shower enclosure fitted over a bathtub with white aluminium frame — a practical and elegant bathroom upgrade.' },
+
+  // Roller Shutters
+  { id: 34, src: '/images/project-roller-shutter-close.jpg', title: 'Roller Shutter Garage Doors', category: 'Roller Shutters', description: 'Double-bay roller shutter garage doors installed on a brick building — heavy-duty steel construction for security and durability.' },
+  { id: 35, src: '/images/project-roller-shutter-wide.jpg', title: 'Roller Shutter Doors Wide View', category: 'Roller Shutters', description: 'Wide-angle view of twin roller shutter doors installed on a residential/commercial property — providing maximum security with smooth automated operation.' },
+
+  // A-Frame Structures
   { id: 10, src: '/images/project-aframe-glass.jpg', title: 'A-Frame Glass Structure', category: 'A-Frame Structures', description: 'Spectacular A-frame structure with full glass facade — showcasing our glass and aluminium fabrication expertise.' },
   { id: 11, src: '/images/project-aframe-wide.jpg', title: 'A-Frame Wide View', category: 'A-Frame Structures', description: 'Wide-angle view of the A-frame glass and steel structure, a standout architectural project.' },
   { id: 12, src: '/images/project-aframe-scaffolding.jpg', title: 'A-Frame Construction in Progress', category: 'A-Frame Structures', description: 'Our skilled team working on the A-frame structure — demonstrating precision glass and steel work at height.' },
   { id: 13, src: '/images/project-aframe-workers.jpg', title: 'A-Frame Glass Installation', category: 'A-Frame Structures', description: 'Workers installing glass panels on the striking A-frame structure with natural rock foundation.' },
-  { id: 14, src: '/images/project-double-storey.jpg', title: 'Double Storey Construction', category: 'Residential', description: 'A double-storey residential property under construction with aluminium window frames being fitted.' },
 ];
 
 export default function Projects() {
@@ -67,12 +100,12 @@ export default function Projects() {
           />
 
           {/* Category Filter */}
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
+          <div className="flex gap-2.5 mb-12 overflow-x-auto pb-2 scrollbar-hide sm:flex-wrap sm:justify-center sm:overflow-visible sm:pb-0">
             {projectCategories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => { setActiveCategory(cat); setSelectedIndex(null); }}
-                className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200 ${
+                className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 whitespace-nowrap shrink-0 ${
                   activeCategory === cat
                     ? 'bg-[#22A652] text-white shadow-md'
                     : 'bg-white text-gray-600 hover:bg-[#22A652]/10 hover:text-[#22A652] border border-gray-200'

@@ -6,10 +6,12 @@ import CTASection from '../components/CTASection';
 import { SERVICES, WHY_CHOOSE_US, WHATSAPP_LINK } from '../constants';
 
 const featuredProjects = [
-  { src: '/images/project-modern-home-exterior.jpg', alt: 'Modern residential home with aluminium windows', label: 'Residential' },
-  { src: '/images/project-aframe-scaffolding.jpg', alt: 'A-frame glass and steel structure', label: 'Glass Fabrication' },
-  { src: '/images/project-village-mall.jpg', alt: 'The Village Mall commercial project', label: 'Commercial' },
-  { src: '/images/project-bay-window.jpg', alt: 'Aluminium bay window installation', label: 'Aluminium Windows' },
+  { src: '/images/project-frameless-garage-door.jpg', alt: 'Frameless Automated Glass Garage Door', label: 'Garage Doors' },
+  { src: '/images/project-shower-clear-glass.jpg', alt: 'Clear Glass Shower Cubicle', label: 'Shower Cubicles' },
+  { src: '/images/project-roller-shutter-close.jpg', alt: 'Roller Shutter Garage Doors', label: 'Roller Shutters' },
+  { src: '/images/project-aframe-scaffolding.jpg', alt: 'A-Frame Glass & Steel Structure', label: 'Glass Fabrication' },
+  { src: '/images/project-modern-home-exterior.jpg', alt: 'Modern Residential Home', label: 'Residential' },
+  { src: '/images/project-village-mall.jpg', alt: 'The Village Mall Commercial Project', label: 'Commercial' },
 ];
 
 export default function Home() {
@@ -28,12 +30,15 @@ export default function Home() {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-40 w-full">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-[#22A652]/20 backdrop-blur-sm border border-[#22A652]/30 rounded-full px-4 py-1.5 mb-8">
+            <div className="inline-flex items-center gap-2 bg-[#22A652]/20 backdrop-blur-sm border border-[#22A652]/30 rounded-full px-4 py-1.5 mb-6">
               <Star size={14} className="text-[#22A652]" />
               <span className="text-[#22A652] text-sm font-medium">Trusted Construction & Aluminium Specialists</span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white/90 tracking-tight mb-2">
+              MATOPO AFRICA <span className="text-[#22A652]">CONSTRUCTION</span>
+            </h2>
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
               Professional Construction & Aluminium Solutions{' '}
               <span className="text-[#22A652]">You Can Trust</span>
             </h1>
@@ -85,10 +90,10 @@ export default function Home() {
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
             {featuredProjects.map((project, index) => (
               <Link to="/projects" key={index} className="group relative aspect-[4/3] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                <img src={project.src} alt={project.alt} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <img src={project.src} alt={project.alt} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
                 <div className="absolute bottom-0 left-0 right-0 p-4">
                   <span className="text-[#6CCB7A] text-xs font-semibold uppercase tracking-wider">{project.label}</span>
@@ -152,18 +157,18 @@ export default function Home() {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-4">
                 <div className="rounded-2xl overflow-hidden shadow-md">
-                  <img src="/images/project-aframe-glass.jpg" alt="A-frame glass structure" className="w-full h-48 object-cover" />
+                  <img src="/images/project-frameless-garage-door.jpg" alt="Frameless automated garage door" className="w-full h-48 object-cover" loading="lazy" />
                 </div>
                 <div className="rounded-2xl overflow-hidden shadow-md">
-                  <img src="/images/project-double-storey.jpg" alt="Double storey construction" className="w-full h-64 object-cover" />
+                  <img src="/images/project-shower-clear-glass.jpg" alt="Clear glass shower cubicle" className="w-full h-64 object-cover" loading="lazy" />
                 </div>
               </div>
               <div className="space-y-4 pt-8">
                 <div className="rounded-2xl overflow-hidden shadow-md">
-                  <img src="/images/project-commercial-shopfront.jpg" alt="Commercial shopfront" className="w-full h-64 object-cover" />
+                  <img src="/images/project-roller-shutter-close.jpg" alt="Roller shutter garage doors" className="w-full h-64 object-cover" loading="lazy" />
                 </div>
                 <div className="rounded-2xl overflow-hidden shadow-md">
-                  <img src="/images/project-thatched-home.jpg" alt="Thatched residential home" className="w-full h-48 object-cover" />
+                  <img src="/images/project-aframe-glass.jpg" alt="A-frame glass structure" className="w-full h-48 object-cover" loading="lazy" />
                 </div>
               </div>
             </div>

@@ -6,9 +6,14 @@ export default function About() {
   return (
     <>
       {/* Page Header */}
-      <section className="bg-gradient-to-br from-[#111111] to-[#1a1a2e] py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">About Us</h1>
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/images/project-team-door-install.jpg" alt="Our team at work" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-[#111111]/80"></div>
+        </div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+          <span className="text-[#22A652] text-sm font-bold tracking-widest uppercase">Matopo Africa Construction</span>
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4 mt-2">About Us</h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
             Learn more about Matopo Africa Construction and our commitment to quality.
           </p>
