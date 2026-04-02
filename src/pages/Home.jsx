@@ -8,10 +8,10 @@ import { SERVICES, WHY_CHOOSE_US, WHATSAPP_LINK } from '../constants';
 const featuredProjects = [
   { src: '/images/project-frameless-garage-door.jpg', alt: 'Frameless Automated Glass Garage Door', label: 'Garage Doors' },
   { src: '/images/project-shower-clear-glass.jpg', alt: 'Clear Glass Shower Cubicle', label: 'Shower Cubicles' },
-  { src: '/images/project-roller-shutter-close.jpg', alt: 'Roller Shutter Garage Doors', label: 'Roller Shutters' },
   { src: '/images/project-aframe-scaffolding.jpg', alt: 'A-Frame Glass & Steel Structure', label: 'Glass Fabrication' },
   { src: '/images/project-modern-home-exterior.jpg', alt: 'Modern Residential Home', label: 'Residential' },
   { src: '/images/project-village-mall.jpg', alt: 'The Village Mall Commercial Project', label: 'Commercial' },
+  { src: '/images/project-roller-shutter-close.jpg', alt: 'Roller Shutter Garage Doors', label: 'Roller Shutters' },
 ];
 
 export default function Home() {
@@ -165,7 +165,7 @@ export default function Home() {
               </div>
               <div className="space-y-4 pt-8">
                 <div className="rounded-2xl overflow-hidden shadow-md">
-                  <img src="/images/project-roller-shutter-close.jpg" alt="Roller shutter garage doors" className="w-full h-64 object-cover" loading="lazy" />
+                  <img src="/images/project-commercial-shopfront.jpg" alt="Commercial shopfront glass" className="w-full h-64 object-cover" loading="lazy" />
                 </div>
                 <div className="rounded-2xl overflow-hidden shadow-md">
                   <img src="/images/project-aframe-glass.jpg" alt="A-frame glass structure" className="w-full h-48 object-cover" loading="lazy" />

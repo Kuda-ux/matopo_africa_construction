@@ -3,7 +3,7 @@ import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 
-const projectCategories = ['All', 'Residential', 'Commercial', 'Aluminium & Glass', 'Garage Doors', 'Shower Cubicles', 'Roller Shutters', 'A-Frame Structures'];
+const projectCategories = ['All', 'Residential', 'Commercial', 'Aluminium & Glass', 'Garage Doors', 'Shower Cubicles', 'A-Frame Structures', 'Roller Shutters'];
 
 const projects = [
   // Residential
@@ -44,15 +44,15 @@ const projects = [
   { id: 32, src: '/images/project-shower-clear-glass.jpg', title: 'Clear Glass Shower Cubicle', category: 'Shower Cubicles', description: 'Premium clear glass shower cubicle with aluminium frame installed in a modern bathroom with stone-effect tiles and rainfall showerhead.' },
   { id: 33, src: '/images/project-shower-bathtub.jpg', title: 'Shower Cubicle on Bathtub', category: 'Shower Cubicles', description: 'Frosted glass shower enclosure fitted over a bathtub with white aluminium frame — a practical and elegant bathroom upgrade.' },
 
-  // Roller Shutters
-  { id: 34, src: '/images/project-roller-shutter-close.jpg', title: 'Roller Shutter Garage Doors', category: 'Roller Shutters', description: 'Double-bay roller shutter garage doors installed on a brick building — heavy-duty steel construction for security and durability.' },
-  { id: 35, src: '/images/project-roller-shutter-wide.jpg', title: 'Roller Shutter Doors Wide View', category: 'Roller Shutters', description: 'Wide-angle view of twin roller shutter doors installed on a residential/commercial property — providing maximum security with smooth automated operation.' },
-
   // A-Frame Structures
   { id: 10, src: '/images/project-aframe-glass.jpg', title: 'A-Frame Glass Structure', category: 'A-Frame Structures', description: 'Spectacular A-frame structure with full glass facade — showcasing our glass and aluminium fabrication expertise.' },
   { id: 11, src: '/images/project-aframe-wide.jpg', title: 'A-Frame Wide View', category: 'A-Frame Structures', description: 'Wide-angle view of the A-frame glass and steel structure, a standout architectural project.' },
   { id: 12, src: '/images/project-aframe-scaffolding.jpg', title: 'A-Frame Construction in Progress', category: 'A-Frame Structures', description: 'Our skilled team working on the A-frame structure — demonstrating precision glass and steel work at height.' },
   { id: 13, src: '/images/project-aframe-workers.jpg', title: 'A-Frame Glass Installation', category: 'A-Frame Structures', description: 'Workers installing glass panels on the striking A-frame structure with natural rock foundation.' },
+
+  // Roller Shutters (placed last)
+  { id: 34, src: '/images/project-roller-shutter-close.jpg', title: 'Roller Shutter Garage Doors', category: 'Roller Shutters', description: 'Double-bay roller shutter garage doors installed on a brick building — heavy-duty steel construction for security and durability.' },
+  { id: 35, src: '/images/project-roller-shutter-wide.jpg', title: 'Roller Shutter Doors Wide View', category: 'Roller Shutters', description: 'Wide-angle view of twin roller shutter doors installed on a residential/commercial property — providing maximum security with smooth automated operation.' },
 ];
 
 export default function Projects() {
